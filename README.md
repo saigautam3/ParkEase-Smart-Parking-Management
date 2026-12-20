@@ -273,10 +273,6 @@ Additional validation during development covered booking-time checks, overlappin
 | Admin | [Open Admin Dashboard](https://dev397828.service-now.com/parkease?id=parkease_admin) |
 | Receptionist | [Open Receptionist Dashboard](https://dev397828.service-now.com/parkease?id=parkease_receptionist) |
 
-A recorded end-to-end demonstration can be linked here after it is uploaded to a shareable video host.
-
-- **Demo video:** Add your public or unlisted video URL here.
-- **Screenshots:** Add dashboard screenshots under `assets/screenshots/`.
 
 ## 14. Future enhancements
 
@@ -286,11 +282,10 @@ A recorded end-to-end demonstration can be linked here after it is uploaded to a
 - Improve operational handling of exceptional or concurrent booking scenarios.
 - Package and document a reusable application export for deployment to another instance.
 
-## 15. Author and project links
+## 15. Other Info
 
 **Project:** ParkEase — Smart Parking Management System  
 **Platform:** ServiceNow  
-**Repository:** [ParkEase-Smart-Parking-Management](https://github.com/saigautam3/ParkEase-Smart-Parking-Management)
 
 ---
 
