@@ -265,26 +265,7 @@ The end-to-end demonstration covered the main booking lifecycle:
 
 Additional validation during development covered booking-time checks, overlapping-booking prevention, slot availability, vehicle ownership, valid status transitions and check-out without a prior check-in.
 
-## 13. Repository structure
-
-```text
-ParkEase-Smart-Parking-Management/
-├── README.md
-├── index.html
-├── assets/
-│   ├── logo/
-│   ├── screenshots/
-│   └── media/
-└── documentation/
-    ├── data-model.md
-    ├── business-rules.md
-    ├── flow-designer.md
-    └── security-and-acls.md
-```
-
-This repository contains the project overview, documentation and static project landing page. The ServiceNow PDI remains the runtime environment. Unless exported separately, this repository does **not** contain a complete, directly installable ServiceNow application package. Add update-set XML or another supported export only after reviewing it and removing instance-specific secrets or sensitive data.
-
-## 14. Demo links
+## 13. Demo links
 
 | Experience | Link |
 |---|---|
@@ -297,7 +278,7 @@ A recorded end-to-end demonstration can be linked here after it is uploaded to a
 - **Demo video:** Add your public or unlisted video URL here.
 - **Screenshots:** Add dashboard screenshots under `assets/screenshots/`.
 
-## 15. Future enhancements
+## 14. Future enhancements
 
 - Add reporting and downloadable booking summaries.
 - Expand parking utilization analytics.
@@ -305,7 +286,7 @@ A recorded end-to-end demonstration can be linked here after it is uploaded to a
 - Improve operational handling of exceptional or concurrent booking scenarios.
 - Package and document a reusable application export for deployment to another instance.
 
-## 16. Author and project links
+## 15. Author and project links
 
 **Project:** ParkEase — Smart Parking Management System  
 **Platform:** ServiceNow  
